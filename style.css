@@ -1,0 +1,173 @@
+/* استيراد خط Inter الاحترافي */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+/* التنسيقات العامة - Dark Tech Cyber */
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    margin: 0;
+    background-color: #080a0f; /* أسود أعمق */
+    color: #c9d1d9; 
+    overflow-x: hidden;
+}
+
+/* Header - المزيج البنفسجي */
+header {
+    background: linear-gradient(135deg, #2d1b4e, #080a0f); /* تدرج بنفسجي فخم */
+    color: #a855f7; /* بنفسجي فاتح نيون */
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 2px solid #a855f7; 
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.2); 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Navbar - تأثير زجاجي مع لمسة بنفسجية */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: rgba(13, 17, 23, 0.85); 
+    backdrop-filter: blur(12px);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.1);
+}
+
+nav a {
+    color: #8b949e;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+nav a:hover {
+    color: #a855f7;
+    background: rgba(168, 85, 247, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Main */
+main {
+    padding: 50px 8%;
+}
+
+/* Sections - Animation */
+.page {
+    animation: techSlide 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes techSlide {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Table - ستايل احترافي بلمسة بنفسجية */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #0f1219;
+    margin-top: 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #1e293b;
+}
+
+th, td {
+    padding: 18px;
+    border-bottom: 1px solid #1e293b;
+    text-align: center;
+}
+
+th {
+    background: #1e1b4b; /* بنفسجي داكن جداً */
+    color: #a855f7;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+tr:hover {
+    background: rgba(168, 85, 247, 0.02);
+}
+
+/* تنسيق لينكات الكورسات داخل الجدول (اللون الأخضر) */
+.course-link {
+    color: #10b981; 
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #10b981;
+    padding: 6px 15px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.course-link:hover {
+    background-color: #10b981;
+    color: #080a0f;
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+}
+
+/* Form - Cyberpunk Clean */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    background-color: #0f1219;
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid #1e293b;
+}
+
+input, textarea {
+    padding: 15px;
+    background-color: #080a0f;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    color: #f0f6fc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.2);
+}
+
+/* Button - اللون الأخضر التوركواز للجذب */
+button {
+    padding: 16px;
+    background: #10b981;
+    color: #080a0f;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.2);
+}
+
+button:hover {
+    background: #34d399;
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #050505;
+    color: #4b5563;
+    font-size: 0.85rem;
+    border-top: 1px solid #1e1b4b;
+}
